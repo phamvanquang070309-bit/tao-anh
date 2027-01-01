@@ -1,561 +1,282 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kỷ Niệm 20 Năm Thành Lập - THCS & THPT Đô Lương 4</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#dff2ff">
+<title>Our Sky, Our Story — Signature Yearbook Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#dff2ff;--blue:#79bde8;--deep:#244c70;--ink:#29435a;--paper:#fffdf8;--pink:#f5dce4;--sage:#dce9dd;--gold:#c6a56a;--shadow:0 22px 65px #527c9b25}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"Be Vietnam Pro",sans-serif;background:linear-gradient(180deg,#eaf7ff,#fffaf6 48%,#f7f3ed);overflow-x:hidden}
+button,input,textarea,select{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}
+.clouds{position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.5;background-image:radial-gradient(ellipse at 10% 15%,#fff 0 8%,transparent 9%),radial-gradient(ellipse at 90% 28%,#fff 0 7%,transparent 8%),radial-gradient(ellipse at 65% 80%,#fff 0 9%,transparent 10%)}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:3;overflow:hidden}.spark{position:absolute;color:#fff9c9;animation:twinkle 3s infinite ease-in-out}@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.7)}50%{opacity:1;transform:scale(1.25)}}
+.cover{min-height:100svh;display:grid;place-items:center;padding:28px;position:relative;background:linear-gradient(150deg,#d9efff 0%,#f9f4f4 52%,#e9f3e9 100%);overflow:hidden}
+.cover:before,.cover:after{content:"";position:absolute;border-radius:50%;background:#fff9;filter:blur(2px)}.cover:before{width:340px;height:130px;top:13%;left:-80px}.cover:after{width:400px;height:150px;right:-100px;bottom:12%}
+.cover-inner{text-align:center;position:relative;z-index:1;max-width:650px}.mini-label{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#6289a5;font-weight:700}
+.cover h1{font:600 clamp(42px,8vw,76px)/1.05 "Playfair Display",serif;color:#315b7b;margin:18px 0 10px}.cover h1 em{color:#85b9db}.cover p{font-size:13px;color:#648097;letter-spacing:.04em}
+.envelope-wrap{width:min(330px,82vw);height:225px;margin:42px auto 28px;position:relative;perspective:1000px;cursor:pointer;filter:drop-shadow(0 18px 24px #6489a944)}
+.envelope{position:absolute;inset:30px 0 0;background:#fffdf8;border-radius:8px;overflow:visible}
+.env-front{position:absolute;inset:0;background:linear-gradient(145deg,#f9e9e9,#f2d9e1);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);border-radius:8px}
+.env-flap{position:absolute;inset:0;background:linear-gradient(145deg,#fff8f1,#eeced9);clip-path:polygon(0 0,100% 0,50% 64%);transform-origin:top;transition:transform .9s cubic-bezier(.2,.7,.2,1);z-index:4}
+.letter-peek{position:absolute;left:8%;width:84%;height:88%;bottom:8px;background:#fffdf9;border:1px solid #ead9c7;display:grid;place-items:center;transition:transform .9s .25s;z-index:2;color:#6486a0;font:italic 20px "Playfair Display",serif}
+.seal{position:absolute;z-index:5;left:50%;top:48%;transform:translate(-50%,-50%);width:47px;height:47px;border-radius:50%;background:#b9d9ed;color:#fff;display:grid;place-items:center;font-size:21px;border:3px solid #fff9;box-shadow:0 4px 12px #7faac655}
+.envelope.open .env-flap{transform:rotateX(180deg);z-index:1}.envelope.open .letter-peek{transform:translateY(-105px);z-index:5}
+.tap-hint{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#6487a1;animation:pulse 1.8s infinite}@keyframes pulse{50%{opacity:.45}}
+.opened-note{display:none}.envelope.opened{animation:fadeAway .8s 1.4s forwards}@keyframes fadeAway{to{opacity:0;transform:translateY(-25px);pointer-events:none}}
+.topnav{position:sticky;top:0;z-index:20;background:#ffffffd9;backdrop-filter:blur(14px);border-bottom:1px solid #d9e8ef;display:flex;justify-content:center;gap:25px;padding:13px 12px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#64819a}
+.topnav a:hover{color:#bd8b9d}
+main{display:none}main.visible{display:block;animation:appear .9s}@keyframes appear{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+section{padding:78px 22px}.container{width:min(100%,1020px);margin:auto}.section-title{text-align:center;margin-bottom:38px}.section-title .over{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#83a9c0;font-weight:700}.section-title h2{font:600 clamp(30px,5vw,48px) "Playfair Display",serif;color:#355d7b;margin:10px 0}.section-title p{font-size:13px;color:#8296a5;max-width:560px;margin:auto}
+.invite-card{max-width:820px;margin:0 auto;background:#fffdf9;border-radius:5px;box-shadow:var(--shadow);padding:clamp(25px,6vw,62px);text-align:center;position:relative;border:1px solid #f0e5db}
+.invite-card:before{content:"";position:absolute;inset:12px;border:1px solid #dceaf0;pointer-events:none}
+.invite-card .tiny{font-size:10px;letter-spacing:.25em;color:#9bb8c8;text-transform:uppercase}
+.invite-card h2{font:600 clamp(36px,7vw,66px)/1.1 "Playfair Display",serif;color:#416b8b;margin:15px 0}
+.invite-card .recipient{font:italic 24px "Playfair Display",serif;color:#c18fa1;margin:14px}
+.invite-photo{width:130px;height:130px;border-radius:50%;margin:22px auto;overflow:hidden;border:5px solid #fff;box-shadow:0 0 0 1px #c9dfea,0 8px 22px #7295a733}
+.invite-photo img{width:100%;height:100%;object-fit:cover}
+.invite-card .details{display:flex;justify-content:center;gap:22px;flex-wrap:wrap;margin:24px 0;color:#607f96;font-size:12px}
+.invite-card blockquote{font:italic 18px/1.7 "Playfair Display",serif;color:#7e8e99;max-width:570px;margin:25px auto}
+.pill-btn{border:0;border-radius:99px;padding:13px 23px;background:#80b8d9;color:white;font-size:11px;letter-spacing:.1em;box-shadow:0 7px 18px #7aa8c444}.pill-btn:hover{background:#649fc5}
+.photo-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.polaroid{background:white;padding:9px 9px 27px;box-shadow:0 10px 25px #59758a1c;transform:rotate(var(--r));transition:.3s}.polaroid:hover{transform:rotate(0) translateY(-6px)}.polaroid img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}.polaroid small{display:block;text-align:center;font:italic 13px "Playfair Display",serif;color:#7893a5;padding-top:9px}
+.count-panel{background:linear-gradient(130deg,#d8effd,#f8e9ef);border-radius:24px;padding:35px 20px;text-align:center;box-shadow:var(--shadow)}.count-panel h3{font:500 27px "Playfair Display",serif;color:#456b88;margin:0 0 20px}.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.count-unit{background:#ffffffc9;border:1px solid #fff;border-radius:15px;min-width:82px;padding:13px 10px}.count-unit b{display:block;font:600 30px "Playfair Display",serif;color:#5b8eaf}.count-unit span{font-size:9px;letter-spacing:.15em;color:#8aa1b1}
+.calendar-event{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:stretch}.calendar{background:white;border-radius:20px;padding:24px;box-shadow:var(--shadow)}.cal-head{display:flex;justify-content:space-between;align-items:center;font:500 22px "Playfair Display",serif;color:#547b98}.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;margin-top:18px;text-align:center}.cal-grid span{padding:9px 0;font-size:11px;color:#8a9eac}.cal-grid .day{color:#4e6c83}.cal-grid .chosen{background:#8fc3e1;color:white;border-radius:50%}
+.event-info{background:#fffdf9;border-radius:20px;padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:center}.event-info h3{font:500 26px "Playfair Display",serif;margin:0 0 15px;color:#456b88}.event-info p{font-size:13px;color:#8295a2;margin:8px 0}.event-info strong{color:#567d99}
+.timeline{max-width:700px;margin:auto;display:grid;gap:15px}.time-item{display:grid;grid-template-columns:105px 1fr;gap:18px;align-items:center;background:#ffffffc9;border:1px solid #e8eef0;padding:18px 20px;border-radius:15px}.time-item time{font-size:12px;color:#82abc4;font-weight:700}.time-item h3{font:500 20px "Playfair Display",serif;color:#4c708b;margin:0}.time-item p{font-size:12px;color:#8b9ba6;margin:4px 0 0}
+.dress-row{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}.swatch{width:105px;text-align:center;font-size:11px;color:#7890a0}.swatch i{display:block;width:72px;height:72px;border-radius:50%;margin:0 auto 10px;border:5px solid #fff;box-shadow:0 5px 15px #607e9522}
+.album{background:#eef7fb}.album-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:700px;margin:auto}.album-slot{aspect-ratio:4/3;background:#fff;border:1px dashed #a9c8da;border-radius:16px;overflow:hidden;position:relative;display:grid;place-items:center;color:#8aa9bc;text-align:center}.album-slot img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.album-slot label{z-index:1;background:#ffffffdf;border-radius:99px;padding:10px 15px;font-size:11px;cursor:pointer}.album-slot input{display:none}
+.map-card{max-width:760px;margin:auto;border-radius:22px;background:#fff;padding:28px;box-shadow:var(--shadow);text-align:center}.map-art{height:180px;border-radius:15px;background:linear-gradient(135deg,#d7edf8,#e5f0e6);display:grid;place-items:center;font-size:42px;margin-bottom:18px}.map-card h3{font:500 25px "Playfair Display",serif;color:#4a708d;margin:5px}.map-card p{font-size:12px;color:#8a9ca8}
+.rsvp{max-width:700px;margin:auto;background:#fffdf9;border-radius:22px;padding:clamp(22px,5vw,42px);box-shadow:var(--shadow)}.field{display:grid;gap:7px;margin-bottom:15px}.field label{font-size:11px;color:#718da1;font-weight:600}.field input,.field textarea,.field select{border:1px solid #dce7eb;border-radius:11px;background:#fff;padding:13px;color:#405c70;outline:none}.field textarea{min-height:90px;resize:vertical}.field input:focus,.field textarea:focus{border-color:#8dbbd5}.rsvp-actions{display:flex;gap:10px;flex-wrap:wrap}
+.guest-list{max-width:700px;margin:20px auto 0;display:grid;gap:10px}.guest{background:#fff;border-left:3px solid #a9cde1;padding:14px 17px;border-radius:8px}.guest b{font:500 18px "Playfair Display",serif;color:#527995}.guest p{font-size:12px;color:#8798a3;margin:4px 0 0}
+footer{text-align:center;padding:45px 20px;background:#d9edf8;color:#6e91a8;font-size:10px;letter-spacing:.16em}footer b{display:block;font:500 26px "Playfair Display",serif;color:#456b88;letter-spacing:0;margin-bottom:8px}
+.music-btn,.studio-toggle{position:fixed;z-index:50;border:0;border-radius:99px;box-shadow:0 8px 25px #496c8330}.music-btn{right:18px;bottom:18px;background:#fff;color:#6289a5;padding:13px 17px}.studio-toggle{left:18px;bottom:18px;background:#456e8c;color:#fff;padding:12px 16px;font-size:11px}
+.studio{position:fixed;z-index:60;inset:0;background:#20384f88;display:none;align-items:flex-end;justify-content:center;padding:12px}.studio.show{display:flex}.studio-panel{background:#fffdf9;width:min(100%,720px);max-height:88svh;overflow:auto;border-radius:22px 22px 12px 12px;padding:22px;box-shadow:0 20px 70px #172c4055}.studio-head{display:flex;justify-content:space-between;align-items:center;position:sticky;top:-22px;background:#fffdf9;padding:4px 0 15px;z-index:2}.studio-head h3{font:500 25px "Playfair Display",serif;margin:0;color:#456b88}.close{border:0;background:#edf5f8;border-radius:50%;width:35px;height:35px;color:#52758d}.studio-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.studio .field{margin:0}.studio .field input,.studio .field select{width:100%}.studio .wide{grid-column:1/-1}.studio-note{font-size:11px;color:#8a9ca8;line-height:1.6}.toast{position:fixed;z-index:100;bottom:75px;left:50%;transform:translateX(-50%);background:#345b78;color:white;padding:11px 18px;border-radius:99px;font-size:12px;display:none}
+@media(max-width:680px){.topnav{gap:13px;font-size:9px;flex-wrap:wrap}.photo-strip{grid-template-columns:repeat(2,1fr);gap:12px}.calendar-event{grid-template-columns:1fr}.time-item{grid-template-columns:75px 1fr;padding:15px}.count-unit{min-width:68px}.count-unit b{font-size:25px}.studio-grid{grid-template-columns:1fr}.studio .wide{grid-column:auto}section{padding:60px 17px}}
 
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Canvas Confetti & Fireworks -->
-    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+/* Signature edition — visual enhancements */
+.cover{isolation:isolate}
+.cover:before{box-shadow:0 0 70px 25px #fff9}
+.cover:after{box-shadow:0 0 80px 25px #fff8}
+.cover-inner{animation:riseIn 1.1s both}
+@keyframes riseIn{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.cover-kicker{display:inline-flex;align-items:center;gap:13px;margin-top:15px;padding:9px 16px;border:1px solid #ffffffbd;border-radius:99px;background:#ffffff55;color:#6386a0;font-size:9px;letter-spacing:.2em;font-weight:700;backdrop-filter:blur(8px)}
+.cover-kicker span{color:#c4a66e;font-size:13px}
+.cover h1{text-shadow:0 8px 25px #789ab01c;letter-spacing:-.035em}
+.envelope-wrap{transition:transform .35s ease,filter .35s ease}
+.envelope-wrap:hover{transform:translateY(-7px) rotate(-1deg);filter:drop-shadow(0 24px 28px #6489b055)}
+.envelope{box-shadow:0 18px 38px #6e8da522}
+.seal{background:linear-gradient(145deg,#d8b982,#a98757);font-family:Georgia,serif}
+section{position:relative}
+.section-title .over{color:#b69a6c;letter-spacing:.3em}
+.section-title h2{letter-spacing:-.025em}
+#invitation .container,.calendar,.event-info,.map-card,.rsvp,.guest-list{box-shadow:0 22px 70px #6488a51a}
+#invitation .container{border:1px solid #fff;background:linear-gradient(145deg,#fffefaed,#ffffffb8);backdrop-filter:blur(10px);position:relative;overflow:hidden}
+#invitation .container:before{content:"✧";position:absolute;right:24px;top:14px;color:#c7a975;font-size:24px;opacity:.7}
+.recipient{font-family:"Playfair Display",serif}
+blockquote{position:relative}
+blockquote:before{content:"“";position:absolute;left:-18px;top:-25px;font:70px "Playfair Display",serif;color:#d8c39e;opacity:.55}
+.count-unit{border:1px solid #ffffffb8;background:linear-gradient(145deg,#ffffffc9,#edf6f8a8);box-shadow:0 10px 30px #6f91a315}
+.count-unit b{font-family:"Playfair Display",serif}
+.memory-ribbon{padding:15px 0!important;overflow:hidden;background:linear-gradient(90deg,#dceefa,#f8e9ec,#f5efdf);border-top:1px solid #fff;border-bottom:1px solid #fff}
+.ribbon-inner{display:flex;align-items:center;justify-content:center;gap:34px;min-width:max-content;animation:ribbonMove 28s linear infinite;color:#66849b;font-size:9px;letter-spacing:.25em;font-weight:700}
+.ribbon-inner i{font-style:normal;color:#c3a46c;font-size:14px}
+@keyframes ribbonMove{to{transform:translateX(-28%)}}
+.calendar,.event-info,.map-card,.rsvp{border:1px solid #fff}
+.polaroid{transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s}
+.polaroid:hover{transform:translateY(-12px) rotate(0deg) scale(1.035);box-shadow:0 28px 55px #456b8528;z-index:2}
+.polaroid img{filter:saturate(.88) contrast(.98)}
+.map-art{background:radial-gradient(circle at 25% 20%,#fff9,transparent 25%),linear-gradient(135deg,#d8edf7,#f5e5e8 55%,#e4eddf)}
+.pill-btn{transition:transform .2s,box-shadow .2s;box-shadow:0 8px 18px #7297ad20}
+.pill-btn:hover{transform:translateY(-2px);box-shadow:0 12px 25px #7297ad35}
+.topnav{box-shadow:0 6px 24px #557c9610}
+footer{position:relative;overflow:hidden}
+footer:before{content:"✦  ✧  ✦";display:block;color:#c6aa77;letter-spacing:1em;margin-bottom:12px}
+.studio-panel{border:1px solid #ffffffaa;box-shadow:0 25px 90px #203d5540}
+.music-btn,.studio-toggle{box-shadow:0 10px 28px #385e7a25;backdrop-filter:blur(10px)}
+@media(max-width:600px){.cover-kicker{font-size:7px;letter-spacing:.13em}.ribbon-inner{justify-content:flex-start}.topnav{gap:13px;font-size:8px;overflow:auto;white-space:nowrap}.cover h1{font-size:clamp(40px,12vw,64px)}}
 
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,800;0,900;1,700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap');
-
-        * {
-            user-select: none;
-            -webkit-user-select: none;
-        }
-
-        body {
-            font-family: 'Montserrat', sans-serif;
-            background: #110000;
-            min-height: 100vh;
-            color: #fff;
-            overflow-x: hidden;
-        }
-
-        /* Nền Canvas Hiệu Ứng Hạt Lấp Lánh */
-        #particleCanvas {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            z-index: 0;
-            pointer-events: none;
-        }
-
-        /* Huy Hiệu Vàng Ánh Kim Hoàng Gia */
-        .royal-badge {
-            background: linear-gradient(135deg, #FFF59D 0%, #FBC02D 25%, #FFA000 50%, #F57F17 75%, #FFD54F 100%);
-            border: 2px solid #FFFFFF;
-            box-shadow: 0 0 25px rgba(255, 215, 0, 0.6), inset 0 2px 6px rgba(255, 255, 255, 0.9);
-            text-shadow: 0 2px 4px rgba(120, 0, 0, 0.4);
-        }
-
-        .gold-glow-text {
-            color: #FFF59D;
-            text-shadow: 0 0 15px rgba(255, 215, 0, 0.8), 0 2px 8px rgba(0,0,0,0.9);
-        }
-
-        .school-title {
-            color: #7A0000;
-            text-shadow: 0 1px 0 rgba(255, 255, 255, 0.8), 0 -1px 0 rgba(0,0,0,0.4);
-        }
-
-        /* Khung Thủy Tinh Cao Cấp */
-        .glass-card {
-            background: rgba(20, 0, 0, 0.65);
-            backdrop-filter: blur(25px);
-            -webkit-backdrop-filter: blur(25px);
-            border: 1px solid rgba(255, 215, 0, 0.4);
-            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8), 0 0 40px rgba(255, 215, 0, 0.15);
-        }
-
-        /* Hiệu ứng viền phát sáng */
-        .glow-border {
-            position: relative;
-        }
-        .glow-border::after {
-            content: '';
-            position: absolute;
-            inset: -3px;
-            border-radius: 9999px;
-            background: linear-gradient(45deg, #FFD700, #FF4500, #FFD700, #FF8C00);
-            z-index: -1;
-            filter: blur(8px);
-            opacity: 0.7;
-            animation: pulseGlow 3s infinite alternate;
-        }
-
-        @keyframes pulseGlow {
-            0% { opacity: 0.5; filter: blur(6px); }
-            100% { opacity: 0.9; filter: blur(12px); }
-        }
-
-        .canvas-container {
-            touch-action: none;
-        }
-
-        /* Tùy chỉnh thanh trượt Slider */
-        input[type=range]::-webkit-slider-thumb {
-            -webkit-appearance: none;
-            height: 20px;
-            width: 20px;
-            border-radius: 50%;
-            background: #FFD700;
-            cursor: pointer;
-            border: 2px solid #7A0000;
-            box-shadow: 0 0 10px rgba(255,215,0,0.8);
-        }
-    </style>
+</style>
 </head>
-<body class="flex flex-col items-center justify-between p-3 md:p-6 relative">
+<body>
+<div class="clouds"></div><div id="stars"></div>
+<header class="cover" id="cover">
+ <div class="cover-inner">
+  <div class="mini-label">THƯ MỜI · CLASS OF 2027</div>
+  <h1>Yearbook <em>Day</em></h1>
+  <p>THPT ĐÔ LƯƠNG 4 · KỶ YẾU LỚP 12</p>
+  <div class="cover-kicker"><span>✦</span> THE LAST CHAPTER, THE BEST MEMORIES <span>✦</span></div>
+  <div class="envelope-wrap" id="envelopeWrap" role="button" tabindex="0" aria-label="Chạm để mở phong thư">
+   <div class="envelope" id="envelope">
+    <div class="letter-peek">A little invitation ✦</div>
+    <div class="env-front"></div><div class="env-flap"></div><div class="seal">✦</div>
+   </div>
+  </div>
+  <div class="tap-hint" id="tapHint">✧ Chạm vào phong thư để mở thiệp ✧</div>
+ </div>
+</header>
 
-    <!-- Nút Bật/Tắt Âm Nhạc Nổi -->
-    <button id="musicToggleBtn" class="fixed top-4 right-4 z-50 bg-gradient-to-r from-amber-400 to-yellow-500 text-red-950 w-12 h-12 rounded-full border-2 border-white shadow-2xl flex items-center justify-center text-xl transition transform hover:scale-110 active:scale-95">
-        <i id="musicIcon" class="fa-solid fa-music"></i>
-    </button>
+<main id="main">
+<nav class="topnav"><a href="#invitation">Thiệp mời</a><a href="#schedule">Lịch trình</a><a href="#album">Album</a><a href="#rsvp">Xác nhận</a><a href="#guestbook">Lưu bút</a></nav>
 
-    <!-- Canvas hạt ánh kim lấp lánh hiệu ứng 3D -->
-    <canvas id="particleCanvas"></canvas>
+<section id="invitation"><div class="container">
+ <div class="invite-card">
+  <div class="tiny">THIỆP MỜI THAM DỰ KỶ YẾU LỚP 12</div>
+  <h2>Yearbook<br>Memories</h2>
+  <div class="tiny">TRÂN TRỌNG KÍNH MỜI</div>
+  <div class="recipient" id="recipient">Bạn thân mến</div>
+  <div class="invite-photo"><img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=500&q=85" alt="Ảnh kỷ yếu minh họa"></div>
+  <div class="tiny">CÙNG LƯU GIỮ NHỮNG NĂM THÁNG RỰC RỠ</div>
+  <blockquote id="quote">“Ba năm thanh xuân cấp ba sắp khép lại. Mong rằng chúng ta sẽ cùng nhau lưu giữ một ngày thật đẹp, để sau này nhớ về vẫn thấy lòng dịu dàng.”</blockquote>
+  <div class="details"><span>📅 <b id="dateText">Chủ Nhật, 10/01/2027</b></span><span>🕢 <b id="timeText">07:30</b></span><span>📍 <b id="placeText">Sân trường THPT Đô Lương 4</b></span></div>
+  <button class="pill-btn" onclick="document.querySelector('#rsvp').scrollIntoView({behavior:'smooth'})">XÁC NHẬN THAM DỰ ✧</button>
+ </div>
+</div></section>
 
-    <!-- Header Sang Trọng -->
-    <header class="text-center my-3 max-w-2xl w-full px-2 z-10">
-        
-        <!-- Nhãn Kỷ Niệm 20 Năm -->
-        <div class="inline-flex items-center gap-2 px-6 py-1.5 bg-gradient-to-r from-amber-400 via-yellow-300 to-amber-500 text-red-950 font-black text-xs md:text-sm rounded-full shadow-2xl mb-3 tracking-widest uppercase border-2 border-white animate-pulse">
-            <i class="fa-solid fa-crown text-amber-900"></i>
-            <span>CHÀO MỪNG KỶ NIỆM 20 NĂM (2006 - 2026)</span>
-            <i class="fa-solid fa-crown text-amber-900"></i>
-        </div>
+<section><div class="container">
+ <div class="section-title"><div class="over">COUNTING DOWN TO THE DAY</div><h2>Đếm ngược ngày kỷ yếu</h2><p>Một ngày đặc biệt đang chờ chúng ta cùng viết tiếp ký ức.</p></div>
+ <div class="count-panel"><h3>Yearbook Day · 2027</h3><div class="countdown">
+  <div class="count-unit"><b id="days">00</b><span>NGÀY</span></div><div class="count-unit"><b id="hours">00</b><span>GIỜ</span></div><div class="count-unit"><b id="minutes">00</b><span>PHÚT</span></div><div class="count-unit"><b id="seconds">00</b><span>GIÂY</span></div>
+ </div></div>
+</div></section>
 
-        <!-- Tên Trường Sắc Nét -->
-        <div class="royal-badge py-3.5 px-4 md:px-8 rounded-2xl my-2 transform transition duration-300 hover:scale-[1.02]">
-            <h1 class="school-title text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight leading-tight">
-                TRƯỜNG THCS & THPT ĐÔ LƯƠNG 4
-            </h1>
-        </div>
+<section id="schedule"><div class="container">
+ <div class="section-title"><div class="over">SAVE THE DATE</div><h2>Ngày hẹn của chúng mình</h2><p>Hãy dành một khoảng thời gian để cùng nhau có mặt nhé!</p></div>
+ <div class="calendar-event">
+  <div class="calendar"><div class="cal-head"><span id="monthName">Tháng 01 · 2027</span><span>✧</span></div><div class="cal-grid" id="calendarGrid"></div></div>
+  <div class="event-info"><h3>Chụp ảnh kỷ yếu lớp 12</h3><p>🗓 <strong id="eventDate">Chủ Nhật, 10 tháng 01 năm 2027</strong></p><p>⏰ <strong id="eventTime">07:30 · Giờ Việt Nam</strong></p><p>📍 <strong id="eventPlace">Sân trường THPT Đô Lương 4</strong></p><p>🎓 CLASS OF 2027 · GRADE 12</p><p style="margin-top:18px"><a class="pill-btn" id="mapLink" href="https://www.google.com/maps/search/?api=1&query=THPT+Do+Luong+4+Nghe+An" target="_blank" rel="noopener">CHỈ ĐƯỜNG ↗</a></p>
+  </div>
+ </div>
+ <div class="section-title" style="margin:58px auto 28px"><div class="over">THE PLAN</div><h2>Timeline sự kiện</h2></div>
+ <div class="timeline" id="timeline">
+  <div class="time-item"><time>07:30 – 08:00</time><div><h3>Gặp gỡ & chuẩn bị</h3><p>Điểm danh, chỉnh trang phục và hội ngộ bạn bè.</p></div></div>
+  <div class="time-item"><time>08:00 – 09:30</time><div><h3>Khoảnh khắc tập thể</h3><p>Cùng nhau lưu lại những khung hình đáng nhớ.</p></div></div>
+  <div class="time-item"><time>09:30 – 10:30</time><div><h3>Ảnh nhóm & ảnh riêng</h3><p>Ghi lại những nụ cười và câu chuyện thân quen.</p></div></div>
+  <div class="time-item"><time>10:30 – 11:00</time><div><h3>Lời chúc & kết thúc</h3><p>Trao nhau lời nhắn, khép lại một buổi sáng thật đẹp.</p></div></div>
+ </div>
+</div></section>
 
-        <!-- Khẩu Hiệu -->
-        <p class="gold-glow-text text-sm md:text-base font-extrabold italic mt-2 tracking-wider">
-            ✨ "GẮN KẾT - VƯƠN XA" ✨
-        </p>
-    </header>
+<section><div class="container">
+ <div class="section-title"><div class="over">DRESS CODE</div><h2>Sắc màu thanh xuân</h2><p>Gợi ý tông màu nhẹ nhàng để những bức ảnh tập thể hài hòa hơn.</p></div>
+ <div class="dress-row"><div class="swatch"><i style="background:#dceefa"></i>Sky blue</div><div class="swatch"><i style="background:#fffaf0"></i>Ivory</div><div class="swatch"><i style="background:#dce8df"></i>Sage green</div><div class="swatch"><i style="background:#efdce4"></i>Pastel pink</div><div class="swatch"><i style="background:#b9c9d7"></i>Soft grey</div></div>
+</div></section>
 
-    <!-- Khối Nội Dung Chính -->
-    <main class="w-full max-w-md glass-card rounded-3xl p-5 my-2 flex flex-col items-center relative z-10">
-        
-        <!-- Khung Canvas Tạo Ảnh Đại Diện -->
-        <div class="glow-border w-full aspect-square rounded-full mb-2">
-            <div class="canvas-container relative w-full h-full rounded-full overflow-hidden bg-slate-950 shadow-2xl">
-                <canvas id="avatarCanvas" width="1200" height="1200" class="w-full h-full cursor-grab active:cursor-grabbing"></canvas>
-                
-                <!-- Hướng dẫn khi chưa chọn ảnh -->
-                <div id="uploadPlaceholder" class="absolute inset-0 flex flex-col items-center justify-center bg-slate-950/80 text-white p-6 text-center transition-opacity duration-300 pointer-events-none">
-                    <div class="w-16 h-16 rounded-full bg-amber-400/20 flex items-center justify-center mb-3 border border-amber-400/50 shadow-lg">
-                        <i class="fa-solid fa-cloud-arrow-up text-3xl text-amber-300 animate-bounce"></i>
-                    </div>
-                    <p class="font-extrabold text-base md:text-lg text-amber-200">Nhấn nút bên dưới để tải ảnh lên</p>
-                    <p class="text-xs text-slate-300 mt-1">Ảnh sẽ tự cắt chuẩn khít 100% theo viền đỏ Facebook</p>
-                </div>
-            </div>
-        </div>
+<section class="album" id="album"><div class="container">
+ <div class="section-title"><div class="over">OUR YEARBOOK ALBUM</div><h2>Những khoảnh khắc đẹp</h2><p>Bốn khung ảnh mẫu đang chờ được thay bằng những tấm hình của lớp mình.</p></div>
+ <div class="photo-strip">
+  <div class="polaroid" style="--r:-2deg"><img id="album1" src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=600&q=85" alt="Ảnh mẫu 1"><small>Our beginning</small></div>
+  <div class="polaroid" style="--r:2deg"><img id="album2" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=600&q=85" alt="Ảnh mẫu 2"><small>Side by side</small></div>
+  <div class="polaroid" style="--r:-1deg"><img id="album3" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=85" alt="Ảnh mẫu 3"><small>Golden moments</small></div>
+  <div class="polaroid" style="--r:2deg"><img id="album4" src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=600&q=85" alt="Ảnh mẫu 4"><small>Forever young</small></div>
+ </div>
+</div></section>
 
-        <!-- Bảng Điều Khiển -->
-        <div class="w-full mt-4 space-y-3.5">
-            
-            <!-- Nút Tải Ảnh Cá Nhân -->
-            <label for="imageInput" class="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-red-700 via-red-600 to-red-800 hover:from-red-800 hover:to-red-900 text-yellow-300 font-extrabold py-3.5 px-6 rounded-2xl shadow-xl cursor-pointer transition transform active:scale-95 border-2 border-yellow-400/50">
-                <i class="fa-solid fa-camera text-xl"></i>
-                <span class="text-base tracking-wide">CHỌN ẢNH CÁ NHÂN</span>
-                <input type="file" id="imageInput" accept="image/*" class="hidden">
-            </label>
+<section><div class="container"><div class="section-title"><div class="over">MEET US HERE</div><h2>Nơi chúng mình gặp nhau</h2></div>
+ <div class="map-card"><div class="map-art">☁️　🎓　🌿</div><h3 id="mapPlace">Sân trường THPT Đô Lương 4</h3><p id="addressText">Nghệ An, Việt Nam</p><a class="pill-btn" id="mapLink2" href="https://www.google.com/maps/search/?api=1&query=THPT+Do+Luong+4+Nghe+An" target="_blank" rel="noopener">MỞ GOOGLE MAPS ↗</a></div>
+</div></section>
 
-            <!-- Thanh Trượt Zoom & Xoay -->
-            <div class="bg-black/40 p-3.5 rounded-2xl space-y-3 border border-amber-500/30">
-                <!-- Phóng to / Thu nhỏ -->
-                <div class="flex items-center gap-3">
-                    <span class="text-xs font-bold text-amber-300 w-16 flex items-center gap-1"><i class="fa-solid fa-magnifying-glass"></i> Zoom:</span>
-                    <input type="range" id="zoomRange" min="0.1" max="3" step="0.01" value="1" disabled class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-amber-400 disabled:opacity-30">
-                </div>
+<section id="rsvp"><div class="container">
+ <div class="section-title"><div class="over">R · S · V · P</div><h2>Xác nhận tham dự</h2><p>Cho chúng mình biết bạn có thể đến chung vui không nhé!</p></div>
+ <form class="rsvp" id="rsvpForm">
+  <div class="field"><label>TÊN CỦA BẠN</label><input id="rsvpName" maxlength="50" placeholder="Nhập tên hoặc biệt danh..." required></div>
+  <div class="field"><label>BẠN SẼ THAM DỰ CHỨ?</label><select id="attendance"><option value="🎉 Mình nhất định sẽ tham gia">🎉 Mình nhất định sẽ tham gia</option><option value="✨ Mình sẽ cố gắng sắp xếp">✨ Mình sẽ cố gắng sắp xếp</option><option value="😢 Xin lỗi, mình bận mất rồi">😢 Xin lỗi, mình bận mất rồi</option></select></div>
+  <div class="field"><label>LỜI CHÚC KỶ YẾU CỦA BẠN</label><textarea id="rsvpWish" maxlength="400" placeholder="Gửi một lời chúc thật đẹp..."></textarea></div>
+  <div class="rsvp-actions"><button class="pill-btn" type="submit">GỬI LỜI CHÚC & XÁC NHẬN ↗</button></div>
+ </form>
+</div></section>
 
-                <!-- Xoay ảnh -->
-                <div class="flex items-center gap-3">
-                    <span class="text-xs font-bold text-amber-300 w-16 flex items-center gap-1"><i class="fa-solid fa-rotate"></i> Xoay:</span>
-                    <input type="range" id="rotateRange" min="-180" max="180" step="1" value="0" disabled class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-amber-400 disabled:opacity-30">
-                </div>
+<section id="guestbook"><div class="container">
+ <div class="section-title"><div class="over">A LITTLE NOTE TO REMEMBER</div><h2>Lời chúc từ mọi người</h2><p>Mỗi lời nhắn là một món quà nhỏ của ngày hôm nay.</p></div>
+ <div class="guest-list" id="guestList"></div>
+</div></section>
+<footer><b>Our Sky, Our Story · Class of 2027</b>THPT ĐÔ LƯƠNG 4 · Một ngày để nhớ, một đời để thương.</footer>
+</main>
 
-                <!-- Nút thao tác nhanh -->
-                <div class="flex justify-between gap-2 pt-1">
-                    <button id="centerBtn" disabled class="flex-1 py-1.5 px-2 bg-amber-500/20 hover:bg-amber-500/40 border border-amber-400/40 rounded-xl text-xs font-bold text-amber-200 disabled:opacity-30 transition">
-                        <i class="fa-solid fa-crosshairs mr-1"></i> Căn giữa
-                    </button>
-                    <button id="resetBtn" disabled class="flex-1 py-1.5 px-2 bg-amber-500/20 hover:bg-amber-500/40 border border-amber-400/40 rounded-xl text-xs font-bold text-amber-200 disabled:opacity-30 transition">
-                        <i class="fa-solid fa-arrows-rotate mr-1"></i> Đặt lại
-                    </button>
-                </div>
-            </div>
+<button class="music-btn" id="musicBtn">♫ <span id="musicText">Bật nhạc</span></button>
+<button class="studio-toggle" id="studioToggle">⚙ Tùy chỉnh thiệp</button>
+<div class="studio" id="studio">
+ <div class="studio-panel">
+  <div class="studio-head"><h3>✧ Studio tùy chỉnh thiệp</h3><button class="close" id="closeStudio">✕</button></div>
+  <p class="studio-note">Thay nội dung mẫu, chọn ảnh và nhạc. Những thay đổi được áp dụng ngay trên trang này. Để lưu ảnh/nhạc vào website GitHub, hãy tải các tệp tương ứng vào repository.</p>
+  <div class="studio-grid">
+   <div class="field"><label>TÊN NGƯỜI NHẬN</label><input id="editGuest" placeholder="Ví dụ: Minh Anh"></div>
+   <div class="field"><label>TÊN LỚP / TRƯỜNG</label><input id="editSchool" value="THPT ĐÔ LƯƠNG 4 · 2027"></div>
+   <div class="field"><label>NGÀY TỔ CHỨC</label><input id="editDate" type="date" value="2027-01-10"></div>
+   <div class="field"><label>GIỜ BẮT ĐẦU</label><input id="editTime" type="time" value="07:30"></div>
+   <div class="field wide"><label>ĐỊA ĐIỂM</label><input id="editPlace" value="Sân trường THPT Đô Lương 4"></div>
+   <div class="field wide"><label>ĐỊA CHỈ CHI TIẾT</label><input id="editAddress" value="Nghệ An, Việt Nam"></div>
+   <div class="field wide"><label>LỜI NHẮN TRÊN THIỆP</label><textarea id="editQuote">Ba năm thanh xuân cấp ba sắp khép lại. Mong rằng chúng ta sẽ cùng nhau lưu giữ một ngày thật đẹp, để sau này nhớ về vẫn thấy lòng dịu dàng.</textarea></div>
+   <div class="field"><label>ẢNH BÌA / ẢNH ĐẠI DIỆN</label><input id="heroUpload" type="file" accept="image/*"></div>
+   <div class="field"><label>NHẠC NỀN MP3 / M4A</label><input id="musicUpload" type="file" accept="audio/mp3,audio/mpeg,audio/mp4,audio/x-m4a"></div>
+   <div class="field"><label>ẢNH ALBUM 1</label><input class="albumUpload" data-target="album1" type="file" accept="image/*"></div>
+   <div class="field"><label>ẢNH ALBUM 2</label><input class="albumUpload" data-target="album2" type="file" accept="image/*"></div>
+   <div class="field"><label>ẢNH ALBUM 3</label><input class="albumUpload" data-target="album3" type="file" accept="image/*"></div>
+   <div class="field"><label>ẢNH ALBUM 4</label><input class="albumUpload" data-target="album4" type="file" accept="image/*"></div>
+   <div class="field wide"><button class="pill-btn" id="applySettings" type="button">ÁP DỤNG NỘI DUNG ✧</button></div>
+   <div class="field wide"><button class="pill-btn" id="makeLink" type="button">TẠO LINK CÁ NHÂN HÓA ↗</button></div>
+   <div class="field wide"><input id="generatedLink" readonly placeholder="Link cá nhân hóa sẽ xuất hiện tại đây"></div>
+   <div class="field wide"><button class="pill-btn" id="copyLink" type="button">SAO CHÉP LINK</button></div>
+   <div class="field wide"><button class="pill-btn" id="saveConfig" type="button">TẢI CẤU HÌNH JSON</button></div>
+  </div>
+  <p class="studio-note">Lưu ý: RSVP và lời chúc ở phiên bản HTML độc lập này được lưu trên trình duyệt hiện tại, không tự đồng bộ cho khách khác. Muốn có bảng quản trị và dữ liệu chung cần kết nối dịch vụ cơ sở dữ liệu.</p>
+ </div>
+</div>
+<div class="toast" id="toast"></div>
+<audio id="music" loop></audio>
 
-            <!-- Nút Tải Ảnh Lên -->
-            <button id="downloadBtn" disabled class="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-500 hover:to-yellow-500 text-red-950 font-black py-4 px-6 rounded-2xl shadow-2xl transition transform active:scale-95 disabled:opacity-40 disabled:cursor-not-allowed border-2 border-white">
-                <i class="fa-solid fa-download text-xl"></i>
-                <span class="text-base tracking-wide">TẢI ÂNH LÊN</span>
-            </button>
-        </div>
-
-        <p class="text-[11px] text-amber-200/70 text-center mt-3 font-medium">
-            <i class="fa-solid fa-hand-pointer text-amber-400"></i> Mẹo: Dùng ngón tay/chuột kéo trực tiếp trên ảnh để di chuyển căn chỉnh.
-        </p>
-    </main>
-
-    <!-- Xem Trước Giao Diện Facebook Chân Thực -->
-    <section class="w-full max-w-md glass-card rounded-3xl p-4 my-3 relative z-10">
-        <h3 class="text-xs font-extrabold text-amber-300 uppercase tracking-widest mb-3 text-center flex items-center justify-center gap-2">
-            <i class="fa-brands fa-facebook text-blue-400 text-sm"></i> Xem Trước Khi Thay Avatar Facebook
-        </h3>
-        
-        <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-700 shadow-xl">
-            <!-- Ảnh bìa giả lập -->
-            <div class="h-20 bg-gradient-to-r from-red-900 via-amber-800 to-red-950 relative"></div>
-            
-            <!-- Hồ sơ Facebook -->
-            <div class="px-4 pb-4 pt-0 relative flex flex-col items-center text-center -mt-10">
-                <div class="w-20 h-20 rounded-full border-4 border-slate-900 overflow-hidden shadow-2xl bg-black">
-                    <img id="fbPreviewImg" src="frame.png" class="w-full h-full object-cover" alt="Facebook Avatar Preview">
-                </div>
-                <div class="mt-2 flex items-center gap-1.5">
-                    <span class="font-bold text-sm text-white">Tên Facebook Của Bạn</span>
-                    <i class="fa-solid fa-circle-check text-blue-500 text-xs"></i>
-                </div>
-                <p class="text-[11px] text-slate-400">Tự hào học sinh / cựu học sinh Đô Lương 4 ❤️</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Chân trang -->
-    <footer class="text-center text-amber-200/60 text-xs my-2 font-medium z-10">
-        © 2006 - 2026 Trường THCS & THPT Đô Lương 4. Tự hào 20 năm phát triển.
-    </footer>
-
-    <!-- Script Xử Lý Toàn Bộ -->
-    <script>
-        /* -------------------------------------------------------------
-           1. HỆ THỐNG ÂM NHẠC LỄ HỘI LẠP TRÌNH BẰNG WEB AUDIO API
-        ------------------------------------------------------------- */
-        let audioCtx = null;
-        let isMusicPlaying = false;
-        let musicInterval = null;
-
-        const musicToggleBtn = document.getElementById('musicToggleBtn');
-        const musicIcon = document.getElementById('musicIcon');
-
-        // Giai điệu khúc ca mừng lễ hội
-        const melody = [
-            { note: 523.25, duration: 0.3 }, // C5
-            { note: 659.25, duration: 0.3 }, // E5
-            { note: 783.99, duration: 0.3 }, // G5
-            { note: 1046.50, duration: 0.6 }, // C6
-            { note: 880.00, duration: 0.3 }, // A5
-            { note: 1046.50, duration: 0.6 } // C6
-        ];
-
-        function playNextNote() {
-            if (!isMusicPlaying) return;
-            let noteIndex = 0;
-            musicInterval = setInterval(() => {
-                if (!isMusicPlaying) {
-                    clearInterval(musicInterval);
-                    return;
-                }
-                const current = melody[noteIndex % melody.length];
-                try {
-                    const osc = audioCtx.createOscillator();
-                    const gain = audioCtx.createGain();
-                    osc.type = 'sine';
-                    osc.frequency.setValueAtTime(current.note, audioCtx.currentTime);
-                    gain.gain.setValueAtTime(0.08, audioCtx.currentTime);
-                    gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + current.duration);
-                    osc.connect(gain);
-                    gain.connect(audioCtx.destination);
-                    osc.start();
-                    osc.stop(audioCtx.currentTime + current.duration);
-                } catch(e) {}
-                noteIndex++;
-            }, 450);
-        }
-
-        function toggleMusic() {
-            if (!audioCtx) {
-                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-            }
-            if (audioCtx.state === 'suspended') {
-                audioCtx.resume();
-            }
-
-            isMusicPlaying = !isMusicPlaying;
-            if (isMusicPlaying) {
-                musicIcon.className = 'fa-solid fa-volume-high text-red-950 animate-bounce';
-                playNextNote();
-            } else {
-                musicIcon.className = 'fa-solid fa-volume-xmark text-red-950';
-                clearInterval(musicInterval);
-            }
-        }
-
-        musicToggleBtn.addEventListener('click', toggleMusic);
-        // Tự kích hoạt âm thanh khi người dùng chạm bất kỳ đâu trên trình duyệt
-        window.addEventListener('click', () => {
-            if (!audioCtx && !isMusicPlaying) {
-                toggleMusic();
-            }
-        }, { once: true });
-
-
-        /* -------------------------------------------------------------
-           2. NỀN HIỆU ỨNG HẠT VÀNG NHƯ SÂN SÂN LỄ HỘI 3D
-        ------------------------------------------------------------- */
-        const pCanvas = document.getElementById('particleCanvas');
-        const pCtx = pCanvas.getContext('2d');
-        let particles = [];
-
-        function resizePCanvas() {
-            pCanvas.width = window.innerWidth;
-            pCanvas.height = window.innerHeight;
-        }
-        window.addEventListener('resize', resizePCanvas);
-        resizePCanvas();
-
-        class Particle {
-            constructor() {
-                this.reset();
-            }
-            reset() {
-                this.x = Math.random() * pCanvas.width;
-                this.y = Math.random() * pCanvas.height;
-                this.size = Math.random() * 2.5 + 0.5;
-                this.speedY = -(Math.random() * 0.8 + 0.2);
-                this.speedX = (Math.random() - 0.5) * 0.5;
-                this.opacity = Math.random() * 0.8 + 0.2;
-                this.color = Math.random() > 0.3 ? '#FFD700' : '#FF4500';
-            }
-            update() {
-                this.y += this.speedY;
-                this.x += this.speedX;
-                if (this.y < 0) this.y = pCanvas.height;
-                if (this.x < 0 || this.x > pCanvas.width) this.x = Math.random() * pCanvas.width;
-            }
-            draw() {
-                pCtx.save();
-                pCtx.globalAlpha = this.opacity;
-                pCtx.fillStyle = this.color;
-                pCtx.beginPath();
-                pCtx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                pCtx.fill();
-                pCtx.restore();
-            }
-        }
-
-        for (let i = 0; i < 60; i++) particles.push(new Particle());
-
-        function animateParticles() {
-            pCtx.clearRect(0, 0, pCanvas.width, pCanvas.height);
-            particles.forEach(p => {
-                p.update();
-                p.draw();
-            });
-            requestAnimationFrame(animateParticles);
-        }
-        animateParticles();
-
-
-        /* -------------------------------------------------------------
-           3. LÕI GHÉP CẮT ẢNH CHUẨN XÁC 100% CỦA CANVAS
-        ------------------------------------------------------------- */
-        const canvas = document.getElementById('avatarCanvas');
-        const ctx = canvas.getContext('2d');
-        const imageInput = document.getElementById('imageInput');
-        const zoomRange = document.getElementById('zoomRange');
-        const rotateRange = document.getElementById('rotateRange');
-        const centerBtn = document.getElementById('centerBtn');
-        const resetBtn = document.getElementById('resetBtn');
-        const downloadBtn = document.getElementById('downloadBtn');
-        const uploadPlaceholder = document.getElementById('uploadPlaceholder');
-        const fbPreviewImg = document.getElementById('fbPreviewImg');
-
-        const frameImage = new Image();
-        frameImage.src = 'frame.png';
-
-        let userImage = null;
-        let imgX = canvas.width / 2;
-        let imgY = canvas.height / 2;
-        let imgScale = 1;
-        let imgRotation = 0;
-        let isDragging = false;
-        let startX, startY;
-
-        function render() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-            const centerX = canvas.width / 2;
-            const centerY = canvas.height / 2;
-            const radius = canvas.width * 0.448; 
-
-            if (userImage) {
-                ctx.save();
-                ctx.beginPath();
-                ctx.arc(centerX, centerY, radius, 0, Math.PI * 2, true);
-                ctx.closePath();
-                ctx.clip();
-
-                ctx.translate(imgX, imgY);
-                ctx.rotate((imgRotation * Math.PI) / 180);
-                ctx.scale(imgScale, imgScale);
-                ctx.drawImage(userImage, -userImage.width / 2, -userImage.height / 2);
-                ctx.restore();
-            }
-
-            if (frameImage.complete && frameImage.naturalWidth !== 0) {
-                ctx.drawImage(frameImage, 0, 0, canvas.width, canvas.height);
-            }
-
-            fbPreviewImg.src = canvas.toDataURL('image/png');
-        }
-
-        frameImage.onload = render;
-
-        imageInput.addEventListener('change', (e) => {
-            const file = e.target.files[0];
-            if (!file) return;
-
-            const reader = new FileReader();
-            reader.onload = (event) => {
-                userImage = new Image();
-                userImage.onload = () => {
-                    uploadPlaceholder.classList.add('opacity-0');
-                    
-                    imgX = canvas.width / 2;
-                    imgY = canvas.height / 2;
-                    imgRotation = 0;
-                    
-                    const scaleX = canvas.width / userImage.width;
-                    const scaleY = canvas.height / userImage.height;
-                    imgScale = Math.max(scaleX, scaleY);
-
-                    zoomRange.value = imgScale;
-                    rotateRange.value = 0;
-                    zoomRange.disabled = false;
-                    rotateRange.disabled = false;
-                    centerBtn.disabled = false;
-                    resetBtn.disabled = false;
-                    downloadBtn.disabled = false;
-
-                    render();
-                };
-                userImage.src = event.target.result;
-            };
-            reader.readAsDataURL(file);
-        });
-
-        zoomRange.addEventListener('input', (e) => {
-            imgScale = parseFloat(e.target.value);
-            render();
-        });
-
-        rotateRange.addEventListener('input', (e) => {
-            imgRotation = parseInt(e.target.value);
-            render();
-        });
-
-        canvas.addEventListener('wheel', (e) => {
-            if (!userImage) return;
-            e.preventDefault();
-            const delta = e.deltaY < 0 ? 0.05 : -0.05;
-            imgScale = Math.min(Math.max(0.1, imgScale + delta), 3);
-            zoomRange.value = imgScale;
-            render();
-        }, { passive: false });
-
-        centerBtn.addEventListener('click', () => {
-            imgX = canvas.width / 2;
-            imgY = canvas.height / 2;
-            render();
-        });
-
-        resetBtn.addEventListener('click', () => {
-            if (!userImage) return;
-            imgX = canvas.width / 2;
-            imgY = canvas.height / 2;
-            imgRotation = 0;
-            const scaleX = canvas.width / userImage.width;
-            const scaleY = canvas.height / userImage.height;
-            imgScale = Math.max(scaleX, scaleY);
-            zoomRange.value = imgScale;
-            rotateRange.value = 0;
-            render();
-        });
-
-        function getCanvasPos(e) {
-            const rect = canvas.getBoundingClientRect();
-            const clientX = e.touches ? e.touches[0].clientX : e.clientX;
-            const clientY = e.touches ? e.touches[0].clientY : e.clientY;
-            return {
-                x: (clientX - rect.left) * (canvas.width / rect.width),
-                y: (clientY - rect.top) * (canvas.height / rect.height)
-            };
-        }
-
-        function handleStart(e) {
-            if (!userImage) return;
-            isDragging = true;
-            const pos = getCanvasPos(e);
-            startX = pos.x - imgX;
-            startY = pos.y - imgY;
-        }
-
-        function handleMove(e) {
-            if (!isDragging) return;
-            e.preventDefault();
-            const pos = getCanvasPos(e);
-            imgX = pos.x - startX;
-            imgY = pos.y - startY;
-            render();
-        }
-
-        function handleEnd() {
-            isDragging = false;
-        }
-
-        canvas.addEventListener('mousedown', handleStart);
-        canvas.addEventListener('mousemove', handleMove);
-        window.addEventListener('mouseup', handleEnd);
-
-        canvas.addEventListener('touchstart', handleStart);
-        canvas.addEventListener('touchmove', handleMove);
-        window.addEventListener('touchend', handleEnd);
-
-        // Nút Tải Ảnh Về
-        downloadBtn.addEventListener('click', () => {
-            confetti({
-                particleCount: 120,
-                spread: 80,
-                origin: { y: 0.6 }
-            });
-
-            setTimeout(() => {
-                confetti({
-                    particleCount: 60,
-                    angle: 60,
-                    spread: 55,
-                    origin: { x: 0 }
-                });
-                confetti({
-                    particleCount: 60,
-                    angle: 120,
-                    spread: 55,
-                    origin: { x: 1 }
-                });
-            }, 200);
-
-            const link = document.createElement('a');
-            link.download = 'avatar-20nam-doluong4.png';
-            link.href = canvas.toDataURL('image/png', 1.0);
-            link.click();
-        });
-    </script>
+<script>
+const $=id=>document.getElementById(id);
+const params=new URLSearchParams(location.search);
+const guest=params.get('guest');
+if(guest) $('recipient').textContent=guest;
+const stars=$('stars');
+for(let i=0;i<30;i++){const s=document.createElement('span');s.className='spark';s.textContent='✦';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.fontSize=(7+Math.random()*10)+'px';s.style.animationDelay=Math.random()*3+'s';stars.append(s)}
+function toast(msg){const t=$('toast');t.textContent=msg;t.style.display='block';setTimeout(()=>t.style.display='none',2600)}
+function openInvite(){if($('envelope').classList.contains('opened'))return;$('envelope').classList.add('open');$('tapHint').textContent='✧ Thiệp đang được mở ✧';setTimeout(()=>{$('envelope').classList.add('opened');$('cover').style.display='none';$('main').classList.add('visible');window.scrollTo(0,0)},1250)}
+$('envelopeWrap').addEventListener('click',openInvite);$('envelopeWrap').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openInvite()}});
+const eventDate=()=>new Date(($('editDate').value||'2027-01-10')+'T'+($('editTime').value||'07:30')+':00');
+function updateDate(){
+ const d=eventDate(),now=new Date(),diff=d-now;
+ $('dateText').textContent=d.toLocaleDateString('vi-VN',{weekday:'long',day:'2-digit',month:'2-digit',year:'numeric'});
+ $('timeText').textContent=$('editTime').value||'07:30';
+ $('eventDate').textContent=d.toLocaleDateString('vi-VN',{weekday:'long',day:'2-digit',month:'long',year:'numeric'});
+ $('eventTime').textContent=($('editTime').value||'07:30')+' · Giờ Việt Nam';
+ $('monthName').textContent='Tháng '+String(d.getMonth()+1).padStart(2,'0')+' · '+d.getFullYear();
+ $('days').textContent=diff>0?String(Math.floor(diff/86400000)).padStart(2,'0'):'00';
+ $('hours').textContent=diff>0?String(Math.floor(diff/3600000)%24).padStart(2,'0'):'00';
+ $('minutes').textContent=diff>0?String(Math.floor(diff/60000)%60).padStart(2,'0'):'00';
+ $('seconds').textContent=diff>0?String(Math.floor(diff/1000)%60).padStart(2,'0'):'00';
+ const first=new Date(d.getFullYear(),d.getMonth(),1).getDay(),count=new Date(d.getFullYear(),d.getMonth()+1,0).getDate();
+ const grid=$('calendarGrid');grid.innerHTML='';['CN','T2','T3','T4','T5','T6','T7'].forEach(x=>{const e=document.createElement('span');e.textContent=x;grid.append(e)});
+ for(let i=0;i<first;i++){const e=document.createElement('span');e.textContent='';grid.append(e)}
+ for(let n=1;n<=count;n++){const e=document.createElement('span');e.textContent=n;e.className='day'+(n===d.getDate()?' chosen':'');grid.append(e)}
+}
+updateDate();setInterval(updateDate,1000);
+$('studioToggle').onclick=()=>$('studio').classList.add('show');$('closeStudio').onclick=()=>$('studio').classList.remove('show');$('studio').addEventListener('click',e=>{if(e.target===$('studio'))$('studio').classList.remove('show')});
+$('applySettings').onclick=()=>{
+ $('recipient').textContent=$('editGuest').value.trim()||'Bạn thân mến';
+ $('dateText').textContent='';$('placeText').textContent=$('editPlace').value;
+ $('mapPlace').textContent=$('editPlace').value;$('addressText').textContent=$('editAddress').value;
+ $('eventPlace').textContent=$('editPlace').value;$('quote').textContent='“'+$('editQuote').value+'”';
+ $('mapLink').href=$('mapLink2').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent($('editPlace').value+' '+$('editAddress').value);
+ updateDate();toast('Đã áp dụng nội dung thiệp!');
+};
+function imagePreview(file,target){if(!file)return;const url=URL.createObjectURL(file);$(target).src=url}
+$('heroUpload').addEventListener('change',e=>{const f=e.target.files[0];if(f)document.querySelector('.invite-photo img').src=URL.createObjectURL(f)});
+document.querySelectorAll('.albumUpload').forEach(input=>input.addEventListener('change',e=>imagePreview(e.target.files[0],input.dataset.target)));
+let musicUrl=null;
+$('musicUpload').addEventListener('change',e=>{const f=e.target.files[0];if(f){if(musicUrl)URL.revokeObjectURL(musicUrl);musicUrl=URL.createObjectURL(f);$('music').src=musicUrl;toast('Đã chọn nhạc nền. Nhấn nút ♫ để phát.')}});
+$('musicBtn').onclick=async()=>{const a=$('music');if(!a.src){toast('Hãy chọn file nhạc trong Studio tùy chỉnh trước nhé.');$('studio').classList.add('show');return}if(a.paused){try{await a.play();$('musicText').textContent='Tắt nhạc'}catch(e){toast('Không phát được tệp nhạc này.')}}else{a.pause();$('musicText').textContent='Bật nhạc'}};
+function readStore(k){try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return []}}
+function addGuest(name,msg,status){const arr=readStore('ybGuestbook');arr.push({name,msg,status,at:Date.now()});localStorage.setItem('ybGuestbook',JSON.stringify(arr));renderGuests()}
+function renderGuests(){const list=$('guestList');list.innerHTML='';readStore('ybGuestbook').slice(-30).reverse().forEach(item=>{const card=document.createElement('div');card.className='guest';const b=document.createElement('b');b.textContent=item.name+' · '+item.status;const p=document.createElement('p');p.textContent=item.msg||'Đã gửi lời xác nhận tham dự.';card.append(b,p);list.append(card)})}
+$('rsvpForm').addEventListener('submit',e=>{e.preventDefault();const name=$('rsvpName').value.trim();if(!name)return;addGuest(name,$('rsvpWish').value.trim(),$('attendance').value);e.target.reset();toast('Đã ghi nhận trên trình duyệt này. Cảm ơn bạn!')});renderGuests();
+$('makeLink').onclick=()=>{const u=new URL(location.href);u.searchParams.set('guest',$('editGuest').value.trim()||'Bạn thân mến');u.searchParams.set('date',$('editDate').value);u.searchParams.set('time',$('editTime').value);u.searchParams.set('place',$('editPlace').value);$('generatedLink').value=u.toString();toast('Đã tạo link cá nhân hóa. Hãy sao chép và gửi bạn bè.')};
+if(params.get('date'))$('editDate').value=params.get('date');if(params.get('time'))$('editTime').value=params.get('time');if(params.get('place'))$('editPlace').value=params.get('place');if(guest){$('editGuest').value=guest;$('recipient').textContent=guest}
+$('copyLink').onclick=async()=>{if(!$('generatedLink').value)$('makeLink').click();try{await navigator.clipboard.writeText($('generatedLink').value);toast('Đã sao chép link!')}catch(e){$('generatedLink').select();toast('Hãy nhấn Ctrl+C để sao chép link.')}};
+$('saveConfig').onclick=()=>{const data={guest:$('editGuest').value,school:$('editSchool').value,date:$('editDate').value,time:$('editTime').value,place:$('editPlace').value,address:$('editAddress').value,quote:$('editQuote').value};const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='yearbook-config.json';a.click();URL.revokeObjectURL(a.href)};
+</script>
 </body>
 </html>
